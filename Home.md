@@ -4,3 +4,5 @@ This app was developed on a short schedule to help spinners track their yardage 
 
 - Upgrade from bcrypt to devise so there can be password recovery.
 - Add React to make this a single page app with edit and add functionality
+- Add an Admin side.
+- Try to move all math to the models.
