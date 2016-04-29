@@ -6,3 +6,4 @@ This app was developed on a short schedule to help spinners track their yardage 
 - Add React to make this a single page app with edit and add functionality
 - Add an Admin side.
 - Try to move all math to the models.
+- Add a simple calculator for guests who don't want to log in
